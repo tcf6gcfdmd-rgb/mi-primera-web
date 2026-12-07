@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ideas claras, diseño cuidado y soluciones digitales para hacer crecer tu proyecto.">
+  <title>Mi primera web</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="#inicio" class="logo">mi-primera-web.</a>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <p class="etiqueta">DISEÑO · CREATIVIDAD · TECNOLOGÍA</p>
+      <h1>Tu próxima gran idea <span>empieza aquí.</span></h1>
+      <p>Creamos experiencias digitales modernas para que tu proyecto destaque.</p>
+      <a class="boton" href="#contacto">Cuéntanos tu idea ↗</a>
+    </section>
+    <section id="servicios">
+      <h2>Lo que hacemos</h2>
+      <div class="servicios">
+        <article>
+          <h3>01. Diseño web</h3>
+          <p>Páginas modernas, elegantes y adaptadas a móviles.</p>
+        </article>
+        <article>
+          <h3>02. Desarrollo</h3>
+          <p>Experiencias digitales rápidas y funcionales.</p>
+        </article>
+        <article>
+          <h3>03. Creatividad</h3>
+          <p>Ideas originales para destacar en Internet.</p>
+        </article>
+      </div>
+    </section>
+    <section id="nosotros">
+      <h2>Lo simple puede ser extraordinario.</h2>
+      <p>Transformamos ideas en proyectos digitales con personalidad.</p>
+    </section>
+    <section id="contacto">
+      <h2>Hablemos de tu proyecto</h2>
+      <form name="contacto" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contacto">
+        <label>Nombre</label>
+        <input type="text" name="nombre" required>
+        <label>Correo electrónico</label>
+        <input type="email" name="email" required>
+        <label>Mensaje</label>
+        <textarea name="mensaje" required></textarea>
+        <button type="submit">Enviar mensaje ↗</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 mi-primera-web. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
